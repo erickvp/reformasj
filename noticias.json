@@ -1,5 +1,11 @@
 [
   {
+    "data": "02/12/2026",
+    "veiculo": "Gazeta Esportiva",
+    "titulo": "Campello explica projeto do novo São Januário",
+    "link": "https://www.gazetaesportiva.com/videos/campello-justifica-escolha-por-ramon-e-antonio-lopes/?amp"
+  },
+  {
     "data": "13/11/2026",
     "veiculo": "O GLOBO",
     "titulo": "Reforma de São Januário, olímpicos, SAF e mais: confira entrevistas com os quatro candidatos à presidência do Vasco",
@@ -214,6 +220,12 @@
     "veiculo": "Vasco Notícias",
     "titulo": "Novo São Januário tem capacidade prevista revelada; veja",
     "link": "https://vasconoticias.com.br/noticias/novo-sao-januario-tem-capacidade-prevista-revelada-veja/"
+  },
+  {
+    "data": "19/11/2025",
+    "veiculo": "www.brasileirao.com.br",
+    "titulo": "Vasco projeta São Januário reformado com cerca de 45 mil lugares, diz dirigente",
+    "link": "https://www.brasileirao.com.br/vasco-projeta-sao-januario-reformado-com-cerca-de-45-mil-lugares-diz-dirigente?completa=1"
   },
   {
     "data": "19/11/2025",
