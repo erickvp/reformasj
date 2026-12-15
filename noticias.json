@@ -1,5 +1,11 @@
 [
   {
+    "data": "14/12/2026",
+    "veiculo": "ge",
+    "titulo": "Vasco aproveita férias para fazer obras e melhorias em São Januário",
+    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/14/vasco-aproveita-ferias-para-fazer-obras-e-melhorias-em-sao-januario.ghtml"
+  },
+  {
     "data": "12/12/2026",
     "veiculo": "Terra",
     "titulo": "Vasco inicia obra importante em São Januário",
@@ -1219,6 +1225,12 @@
   },
   {
     "data": "07/11/2023",
+    "veiculo": "Trivela",
+    "titulo": "Está chegando a hora do sonho se realizar: Vasco dá importante passo para reformar São Januário",
+    "link": "https://trivela.com.br/brasil/campeonato-brasileiro/vasco-reforma-sao-januario/"
+  },
+  {
+    "data": "07/11/2023",
     "veiculo": "ESPN Brasil",
     "titulo": "Prefeito do Rio assina projeto de lei para viabilizar 'novo estádio de São Januário', casa do Vasco",
     "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/12838160/prefeito-rio-assina-projeto-lei-viabilizar-novo-estadio-sao-januario-casa-vasco"
@@ -1396,6 +1408,12 @@
     "veiculo": "cultura.uol.com.br",
     "titulo": "Confira o projeto de modernização de São Januário",
     "link": "https://cultura.uol.com.br/esporte/vascodagama/2020/08/28/1851_confira-o-projeto-de-modernizacao-de-sao-januario.html"
+  },
+  {
+    "data": "27/08/2020",
+    "veiculo": "Esporte News Mundo",
+    "titulo": "Setor popular, preço de ingresso, naming rights, museu, obras no entorno… Vasco detalha projeto da reforma de São Januário",
+    "link": "https://esportenewsmundo.com.br/setor-popular-preco-de-ingresso-naming-rights-museu-obras-no-entorno-vasco-detalha-projeto-da-reforma-de-sao-januario/"
   },
   {
     "data": "27/08/2020",
