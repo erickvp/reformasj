@@ -1,5 +1,11 @@
 [
   {
+    "data": "16/12/2026",
+    "veiculo": "Gazeta Esportiva",
+    "titulo": "Pedrinho revela procura por construtoras para reforma em São Januário",
+    "link": "https://www.gazetaesportiva.com/videos/pedrinho-revela-procura-por-construtoras-para-reforma-em-sao-januario-2/?amp"
+  },
+  {
     "data": "14/12/2026",
     "veiculo": "ge",
     "titulo": "Vasco aproveita férias para fazer obras e melhorias em São Januário",
@@ -298,6 +304,12 @@
     "veiculo": "O GLOBO",
     "titulo": "São Januário: com termo assinado, relembre projeto de reforma do estádio do Vasco",
     "link": "https://oglobo.globo.com/esportes/futebol/vasco/noticia/2025/10/04/sao-januario-com-termo-assinado-relembre-projeto-de-reforma-do-estadio.ghtml"
+  },
+  {
+    "data": "03/10/2025",
+    "veiculo": "NSC Total",
+    "titulo": "Vasco recebe \"aval\" crucial da prefeitura para reforma de São Januário",
+    "link": "https://www.nsctotal.com.br/esportes/vasco-recebe-aval-crucial-da-prefeitura-para-reforma-de-sao-januario"
   },
   {
     "data": "03/10/2025",
@@ -1222,6 +1234,12 @@
     "veiculo": "UOL",
     "titulo": "Crefisa, caravela, caixote... Quais os projetos de reforma de São Januário?",
     "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2023/11/08/crefisa-caravela-wtorre-quais-os-projetos-de-reforma-de-sao-januario.htm"
+  },
+  {
+    "data": "07/11/2023",
+    "veiculo": "UOL",
+    "titulo": "Prefeitura assina projeto de lei que viabiliza reforma de São Januário",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2023/11/07/prefeitura-assina-projeto-de-lei-que-viabiliza-reforma-de-sao-januario.htm"
   },
   {
     "data": "07/11/2023",
